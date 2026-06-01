@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
 /*
  * ============================================================
  *  RED TODO APP — DEFAULT THEME
@@ -8,19 +10,19 @@
 
 :root {
   /* ── Primary palette ── */
-  --color-bg:        #ff6b35;   /* 🎨 CHANGE ME: page background */
-  --color-surface:   #fffbe6;   /* 🎨 CHANGE ME: card / form background */
-  --color-primary:   #d62828;   /* 🎨 CHANGE ME: header, buttons */
-  --color-accent:    #ffe66d;   /* 🎨 CHANGE ME: highlights */
-  --color-text:      #1a1a2e;   /* 🎨 CHANGE ME: body text */
-  --color-done-text: #888;      /* 🎨 CHANGE ME: completed item text */
+  --color-bg:        #f0f2f5;
+  --color-surface:   #ffffff;
+  --color-primary:   #1e3a5f;
+  --color-accent:    #2e86ab;
+  --color-text:      #2d3748;
+  --color-done-text: #a0aec0;
 
   /* ── Typography ── */
-  --font-family:     'Comic Sans MS', 'Comic Sans', 'Chalkboard SE', cursive; /* 🎨 CHANGE ME */
-  --font-size-base:  18px;                                                    /* 🎨 CHANGE ME */
+  --font-family:     'Inter', system-ui, -apple-system, sans-serif;
+  --font-size-base:  16px;
 
   /* ── Layout ── */
-  --border-radius:   4px;
+  --border-radius:   8px;
   --max-width:       640px;
 }
 
@@ -48,7 +50,7 @@ body {
   font-size: 1rem;
   font-weight: bold;
   letter-spacing: 0.05em;
-  border-bottom: 3px solid #000;
+  border-bottom: 1px solid #e2e8f0;
 }
 
 .change-me-banner a {
@@ -62,12 +64,11 @@ header {
   color: #fff;
   padding: 2rem 1rem 1.5rem;
   text-align: center;
-  border-bottom: 4px solid #000;
 }
 
 header h1 {
   font-size: 2.8rem;
-  text-shadow: 3px 3px 0 #000;
+  font-weight: 700;
   line-height: 1.1;
 }
 
@@ -96,35 +97,36 @@ main {
   padding: 0.7rem 1rem;
   font-size: 1rem;
   font-family: var(--font-family);
-  border: 3px solid #000;
+  border: 1px solid #e2e8f0;
   border-radius: var(--border-radius);
   background: var(--color-surface);
   color: var(--color-text);
   outline: none;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
 }
 
 .add-form input:focus {
-  border-color: var(--color-primary);
-  box-shadow: 3px 3px 0 #000;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(46,134,171,0.15);
 }
 
 .add-form button {
   padding: 0.7rem 1.4rem;
   font-size: 1rem;
   font-family: var(--font-family);
-  font-weight: bold;
+  font-weight: 600;
   background: var(--color-primary);
   color: #fff;
-  border: 3px solid #000;
+  border: 1px solid transparent;
   border-radius: var(--border-radius);
   cursor: pointer;
   white-space: nowrap;
-  box-shadow: 3px 3px 0 #000;
-  transition: transform 0.05s, box-shadow 0.05s;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  transition: background 0.15s, box-shadow 0.15s;
 }
 
-.add-form button:hover  { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 #000; }
-.add-form button:active { transform: translate(2px,2px);   box-shadow: 1px 1px 0 #000; }
+.add-form button:hover  { background: var(--color-accent); box-shadow: 0 2px 6px rgba(0,0,0,0.12); }
+.add-form button:active { background: var(--color-accent); box-shadow: 0 1px 2px rgba(0,0,0,0.08); }
 
 /* ── Stats bar ── */
 .stats {
@@ -145,11 +147,11 @@ main {
   align-items: center;
   gap: 0.75rem;
   background: var(--color-surface);
-  border: 3px solid #000;
+  border: 1px solid #e2e8f0;
   border-radius: var(--border-radius);
   padding: 0.75rem 1rem;
   margin-bottom: 0.5rem;
-  box-shadow: 3px 3px 0 #000;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
   transition: opacity 0.15s;
 }
 
